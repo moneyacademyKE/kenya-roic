@@ -1,0 +1,52 @@
+**Capital and reserves**
+**Cash and cash equivalents at end of period**
+**Current assets**
+**Current liabilities**
+**EBITDA**
+**EQUITY AND LIABILITIES**
+**Earnings per share (KShs)**
+**Net (decrease)/increase in cash and cash equivalents**
+**Net cash generated from operating activities**
+**Net cash used in financing activities**
+**Net cash used in investing activities**
+**Non-current assets**
+**Non-current liabilities**
+**Operating profit**
+**Other comprehensive income:**
+**Profit before income tax**
+**Profit for the period**
+**Total assets**
+**Total current assets**
+**Total current liabilities**
+**Total equity and liabilities**
+**Total equity**
+**Total non-current assets**
+**Total non-current liabilities**
+**Total revenue**
+:---
+Assets
+Borrowings
+Cash and bank balances
+Cash and cash equivalents at start of period
+Cash generated from operations
+Current income tax
+Deferred income tax
+Depreciation and amortisation
+Description
+Direct costs
+Income tax expense
+Income tax paid
+Intangible assets
+Inventories
+Item
+Net finance costs
+Operating expenses
+Other income
+Other non-current assets
+Property, plant and equipmen
+Retained earnings
+Service revenue
+Share capital
+Total comprehensive income for the period
+Trade and other payables
+Trade and other receivables

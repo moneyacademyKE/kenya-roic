@@ -1,0 +1,39 @@
+
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment Variables
+.env
+.env.local
+.env.production
+.env.development
+
+# Build Output
+dist/
+build/
+.output/
+.vercel/
+.cloudflare/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode
+.idea
+*.swp
+
+# Temporary
+tmp/
+
+# Data Extractions (Might be large, but useful for user; keeping unless explicitly large)
+# For now, I'll keep data/ because that's the point of the project, but exclude specific large files if any.
+# I will NOT ignore data/nse-data.json or data/extractions/*.md as they are part of the "archive utility" promise.
+# If they become too large for GitHub ( > 100MB), we might need LFS.

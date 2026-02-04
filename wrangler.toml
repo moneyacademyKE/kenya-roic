@@ -1,0 +1,29 @@
+name = "kenya-roic"
+compatibility_date = "2024-11-12"
+compatibility_flags = ["nodejs_compat"]
+
+# SolidStart Nitro Output
+main = ".output/server/index.mjs"
+assets = { directory = ".output/public" }
+
+# Durable Objects (The Process) - Disabled until export resolved
+# [[durable_objects.bindings]]
+# name = "TICKER_DO"
+# class_name = "TickerDO"
+
+# [[migrations]]
+# tag = "v1"
+# new_classes = ["TickerDO"]
+
+# R2 Bucket (The Values - Immutable History)
+[[r2_buckets]]
+binding = "FINANCIALS_BUCKET"
+bucket_name = "kenya-roic-financials"
+
+# Public Access to Assets
+# [site]
+# bucket = ".output/public"
+
+[[routes]]
+pattern = "nse.moecapital.com"
+custom_domain = true

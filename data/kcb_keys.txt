@@ -1,0 +1,136 @@
+
+**1. INTEREST INCOME**
+**1. NON-PERFORMING LOANS AND ADVANCES**
+**1.5 Total interest income**
+**12. Profit/(loss) after tax and exceptional items**
+**14. Profit/(loss) after tax and exceptional items and Minority Interest**
+**15. Other Comprehensive income:**
+**16. Other comprehensive income for the year net of tax**
+**17. Total comprehensive income for the year**
+**18. EARNINGS PER SHARE - DILUTED & BASIC KSHS**
+**19. DIVIDEND PER SHARE - DECLARED KSHS**
+**2. INSIDER LOANS AND ADVANCES**
+**2. INTEREST EXPENSE**
+**2.4. Total interest expenses**
+**21. TOTAL ASSETS**
+**3. NET INTEREST INCOME/(LOSS)**
+**3. OFF-BALANCE SHEET ITEMS**
+**34. TOTAL LIABILITIES**
+**4. CAPITAL STRENGTH**
+**4. OTHER OPERATING INCOME**
+**4.6. Total other operating income**
+**43. TOTAL SHAREHOLDERS' FUNDS**
+**45. TOTAL LIABILITIES AND SHAREHOLDERS' FUNDS**
+**5. LIQUIDITY**
+**5. TOTAL OPERATING INCOME**
+**6. OTHER OPERATING EXPENSES**
+**6.8. Total other operating expenses**
+**7. Profit/(loss) before tax and exceptional items**
+**9. Profit/(loss) after exceptional items**
+**A. ASSETS**
+**B. LIABILITIES**
+**C. SHAREHOLDERS' FUNDS**
+**c) Excess (a-b)**
+**c) Total Insider Loans and Advances and other facilities**
+**c) Total Non-Performing Loans and Advances (a-b)**
+**d) Total Contingent Liabilities**
+**e) Net Non-Performing Loans and Advances (c-d)**
+**e) Total Capital (a+d)**
+**g) Core Capital/Total deposits Liabilities**
+**g) Net NPLs Exposure (e-f)**
+**i) Excess (g-h)**
+**j) Core Capital/total risk weighted assets**
+**l) Excess (j-k)**
+**m) Total Capital/total risk weighted assets**
+**o) Excess (m-n)**
+1. Cash (both Local & Foreign)
+1.1. Loans and advances
+1.2. Government securities
+1.3. Deposits and placements with banking institutions
+1.4. Other Interest Income
+10. Balances due from group companies
+10. Current tax
+11. Deferred tax
+11. Investments in associates
+12. Investments in subsidiary companies
+13. Investments in joint ventures
+13. Minority Interes
+14. Investment properties
+15. Property and equipmen
+15.1. Exchange differences from translating the financial statements of foreign operations
+15.2. Fair value changes in available-for-sale financial assets
+15.3. Re-measurement of defined benefit pension fund
+15.4. Share of other comprehensive income of associates
+15.5. Income tax relating to components of other comprehensive income
+16. Prepaid lease rentals
+17. Intangible assets
+18. Deferred tax asse
+19. Retirement benefit asse
+2. Balances due from Central Bank of Kenya
+2.1. Customer deposits
+2.2. Deposits and placement from banking institutions
+2.3. Other interest expenses
+20. Other assets
+22. Balances due to Central Bank of Kenya
+23. Customer deposits
+24. Deposits and balances due to local banking institutions
+25. Deposits and balances due to foreign banking institutions
+26. Other money market deposits
+27. Borrowed funds
+28. Balances due to group companies
+29. Tax payable
+3. Kenya Government and other securities held for dealing purposes
+30. Dividends payable
+31. Deferred tax liability
+32. Retirement benefit liability
+33. Other liabilities
+35. Paid up/Assigned capital
+36. Share premium/(discount)
+37. Revaluation reserves
+38. Retained earnings/Accumulated losses
+39. Statutory loan loss reserve
+4. Financial Assets at fair value through profit and loss
+4.1 Fees and commissions on loans and advances
+4.2. Other fees and commissions
+4.3. Foreign exchange trading income
+4.4. Dividend Income
+4.5. Other income
+40. Other Reserves/ Re-measurement of defined benefit asset/liability
+41. Proposed dividends
+42. Capital grants
+44. Minority Interes
+5. Investment securities:
+6. Deposits and balances due from local banking institutions
+6.1. Loan loss provision
+6.2. Staff costs
+6.3. Directors' emoluments
+6.4. Rental charges
+6.5. Depreciation charge on property and equipmen
+6.6. Amortisation charges
+6.7. Other operating expenses
+7. Deposits and balances due from banking institutions abroad
+8. Exceptional items
+8. Tax recoverable
+9. Loans and advances to customers (net)
+:---
+a) Core capital
+a) Directors, Shareholders and Associates
+a) Gross Non-performing loans and advances
+a) Held at amortized cost: a. Kenya Government securities
+a) Letters of credit, guarantees, acceptances
+a) Liquidity Ratio
+b) Employees
+b) Fair value through OCI: a. Kenya Government securities
+b) Forwards, swaps and options
+b) Less Interest in Suspense
+b) Minimum Statutory Capital
+b) Minimum Statutory Ratio
+b. Other securities
+c) Other contingent liabilities
+d) Less Loan Loss Provision
+d) Supplementary Capital
+f) Discounted Value of Securities
+f) Total risk weighted assets
+h) Minimum statutory Ratio
+k) Minimum Statutory Ratio
+n) Minimum statutory Ratio
