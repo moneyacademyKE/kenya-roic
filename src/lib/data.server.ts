@@ -107,3 +107,4 @@ function getFallbackData(): NSEData {
   return {
     companies: [], financials: {}
   };
+}
