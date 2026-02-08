@@ -1,7 +1,7 @@
 import { Title } from "@solidjs/meta";
 import { createSignal, For, Show } from "solid-js";
 import { createAsync, query } from "@solidjs/router";
-import { getNSEData, getFinancials, getTopCompaniesByRevenue, type NSEData, type CompanyFinancials } from "~/lib/data.server";
+import { getNSEData, getFinancials, getTopCompaniesByRevenue, getPrice, type NSEData, type CompanyFinancials } from "~/lib/data.server";
 
 // Server function to load NSE data
 const loadNSEData = query(async (): Promise<NSEData> => {
@@ -41,6 +41,13 @@ export default function Home() {
     const t = ticker();
     if (!data || !t) return undefined;
     return getFinancials(data, t);
+  };
+
+  const price = () => {
+    const data = nseData();
+    const t = ticker();
+    if (!data || !t) return null;
+    return getPrice(data, t);
   };
 
   const periods = () => {
@@ -111,7 +118,14 @@ export default function Home() {
                     class="stock-card"
                     onClick={() => { setTicker(stock.ticker); setActiveTab("financials"); }}
                   >
-                    <div class="stock-card-ticker">{stock.ticker}</div>
+                    <div style={{display: "flex", "justify-content": "space-between", "align-items": "center"}}>
+                       <div class="stock-card-ticker">{stock.ticker}</div>
+                       <Show when={nseData() && getPrice(nseData()!, stock.ticker)}>
+                         <div style={{color: "#4ade80", "font-weight": "600", "font-size": "0.9em"}}>
+                           KES {getPrice(nseData()!, stock.ticker)?.toFixed(2)}
+                         </div>
+                       </Show>
+                    </div>
                     <div class="stock-card-name">{stock.name}</div>
                     <div class="stock-card-sector">{stock.sector}</div>
                   </div>
@@ -139,12 +153,21 @@ export default function Home() {
               </div>
             </div>
           </div>
-          <Show when={financials()}>
-            <div style={{ display: "flex", "align-items": "center", gap: "1rem", "margin-top": "1rem" }}>
-              <span class="stock-price">KES {latestRevenue().toFixed(1)}B</span>
-              <span style={{ color: "var(--text-secondary)", "font-size": "0.875rem" }}>Revenue (Latest)</span>
-            </div>
-          </Show>
+          <div style={{ display: "flex", "align-items": "center", gap: "2rem", "margin-top": "1rem" }}>
+            <Show when={price()}>
+              <div>
+                 <span class="stock-price">KES {price()?.toFixed(2)}</span>
+                 <span style={{"color": "#4ade80", "font-weight": "bold", "margin-left": "0.5rem", "font-size": "0.75rem", "border": "1px solid #4ade80", "padding": "2px 6px", "border-radius": "4px"}}>LIVE</span>
+                 <div style={{ color: "var(--text-secondary)", "font-size": "0.875rem" }}>Current Price</div>
+              </div>
+            </Show>
+            <Show when={financials()}>
+              <div>
+                <span class="stock-price" style={{ "font-size": "1.5rem" }}>KES {latestRevenue().toFixed(1)}B</span>
+                <div style={{ color: "var(--text-secondary)", "font-size": "0.875rem" }}>Revenue (LTM)</div>
+              </div>
+            </Show>
+          </div>
         </div>
 
         {/* Navigation Tabs */}

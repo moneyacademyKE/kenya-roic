@@ -24,6 +24,7 @@ bucket_name = "kenya-roic-financials"
 # [site]
 # bucket = ".output/public"
 
-[[routes]]
-pattern = "nse.moecapital.com"
-custom_domain = true
+# Removed: now served via moecapital.com/nse
+# [[routes]]
+# pattern = "nse.moecapital.com"
+# custom_domain = true

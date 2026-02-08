@@ -5,7 +5,7 @@
 [![Cloudflare Workers](https://img.shields.io/badge/Cloudflare-Workers-F38020?logo=cloudflare)](https://workers.cloudflare.com)
 [![SolidJS](https://img.shields.io/badge/SolidJS-2C4F7C?logo=solid)](https://solidjs.com)
 
-**Live:** [nse.moecapital.com](https://nse.moecapital.com)
+**Live:** [moecapital.com/nse](https://moecapital.com/nse)
 
 ## Features
 
